@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, MapPin, Github, Linkedin, Twitter, Send, CheckCircle } from 'lucide-react';
+import { Mail, MapPin, Linkedin, Instagram, Send, CheckCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const Footer = () => {
@@ -37,7 +37,7 @@ const Footer = () => {
   };
 
   return (
-    <footer id="contact" className="relative bg-black text-white pt-32 pb-12 overflow-hidden">
+    <footer id="contact" className="relative bg-[#0f0f10]/90 text-white pt-32 pb-12 overflow-hidden">
       
       {/* --- DECORATIVE BACKGROUND LOGO/TEXT --- */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-0">
@@ -59,42 +59,52 @@ const Footer = () => {
           className="md:w-1/2"
         >
           <h2 className="font-display text-5xl md:text-7xl font-bold mb-8 leading-tight">
-            LET'S BUILD <br />
+            LET'S GROW <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-500">
-              SOMETHING GREAT.
+              TOGETHER.
             </span>
           </h2>
           
           <p className="text-zinc-400 text-lg mb-12 max-w-md leading-relaxed">
-            Have a project in mind? Looking for a Java/React developer? 
-            Let's collaborate to create robust and meaningful digital solutions.
+            Need influencer marketing, digital campaigns, reviews growth, or customer support? 
+            Let's build a plan that elevates trust and drives measurable results.
           </p>
 
-          <div className="space-y-6 mb-12">
-            <div className="flex items-center gap-4 group cursor-pointer">
-              <div className="w-12 h-12 bg-zinc-900 rounded-full flex items-center justify-center group-hover:bg-yellow-500 transition-colors duration-300">
-                <Mail size={20} className="text-white group-hover:text-black transition-colors" />
-              </div>
-              <div>
-                <p className="text-xs text-zinc-500 uppercase tracking-widest font-bold">Email</p>
-                <p className="text-xl font-display font-bold">contact@mca.dev</p>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-4 group cursor-pointer">
-              <div className="w-12 h-12 bg-zinc-900 rounded-full flex items-center justify-center group-hover:bg-yellow-500 transition-colors duration-300">
-                <MapPin size={20} className="text-white group-hover:text-black transition-colors" />
-              </div>
-              <div>
-                <p className="text-xs text-zinc-500 uppercase tracking-widest font-bold">Location</p>
-                <p className="text-xl font-display font-bold">Raipur, India</p>
-              </div>
+          <div className="mb-12">
+            <div className="w-full h-64 rounded-2xl overflow-hidden border border-zinc-800 bg-[#0f0f10]">
+              <iframe
+                title="Rourkela Map"
+                src="https://www.google.com/maps?q=Rourkela&output=embed"
+                className="w-full h-full"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
             </div>
           </div>
 
+          <div className="space-y-6 mb-12">
+            <a
+              href="https://share.google/NG1Z0tbDTotXuluWz"
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center gap-4 group cursor-pointer"
+            >
+              <div className="w-12 h-12 bg-zinc-900 rounded-full flex items-center justify-center group-hover:bg-[#cbb998] transition-colors duration-300">
+                <MapPin size={20} className="text-white group-hover:text-[#101010] transition-colors" />
+              </div>
+              <div>
+                <p className="text-xs text-zinc-500 uppercase tracking-widest font-bold">Location</p>
+                <p className="text-xl font-display font-bold">Rourkela</p>
+              </div>
+            </a>
+          </div>
+
           <div className="flex gap-4">
-            {[Github, Linkedin, Twitter].map((Icon, i) => (
-              <a key={i} href="#" className="w-12 h-12 border border-zinc-800 rounded-full flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+            {[
+              { Icon: Linkedin, href: "https://www.linkedin.com/company/revbaar" },
+              { Icon: Instagram, href: "https://www.instagram.com/revbaar/" },
+            ].map(({ Icon, href }, i) => (
+              <a key={i} href={href} className="w-12 h-12 border border-zinc-800 rounded-full flex items-center justify-center hover:bg-[#cbb998] hover:text-[#101010] transition-all duration-300">
                 <Icon size={20} />
               </a>
             ))}
@@ -116,12 +126,12 @@ const Footer = () => {
               <div className="group">
                 <label className="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-2 block group-focus-within:text-yellow-500 transition-colors">First Name</label>
                 {/* Note: Added name="first_name" and required */}
-                <input type="text" name="first_name" required className="w-full bg-transparent border-b border-zinc-700 py-3 text-xl focus:outline-none focus:border-yellow-500 transition-colors placeholder-zinc-800 text-white" placeholder="John" />
+                <input type="text" name="first_name" required className="w-full bg-transparent border-b border-zinc-700 py-3 text-xl focus:outline-none focus:border-yellow-500 transition-colors placeholder-zinc-800 text-white" placeholder="Aarav" />
               </div>
               <div className="group">
                 <label className="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-2 block group-focus-within:text-yellow-500 transition-colors">Last Name</label>
                 {/* Note: Added name="last_name" and required */}
-                <input type="text" name="last_name" required className="w-full bg-transparent border-b border-zinc-700 py-3 text-xl focus:outline-none focus:border-yellow-500 transition-colors placeholder-zinc-800 text-white" placeholder="Doe" />
+                <input type="text" name="last_name" required className="w-full bg-transparent border-b border-zinc-700 py-3 text-xl focus:outline-none focus:border-yellow-500 transition-colors placeholder-zinc-800 text-white" placeholder="Sharma" />
               </div>
             </div>
 
@@ -149,7 +159,7 @@ const Footer = () => {
               type="submit" 
               disabled={status === "Submitting"}
               className={`py-4 px-8 font-bold uppercase tracking-wider mt-4 transition-colors flex items-center justify-center gap-3 group
-                ${status === "Success" ? "bg-green-500 text-white" : "bg-white text-black hover:bg-yellow-500"}
+                ${status === "Success" ? "bg-green-500 text-white" : "bg-[#cbb998] text-[#101010] hover:bg-[#e2d2b4]"}
                 ${status === "Submitting" ? "opacity-70 cursor-not-allowed" : ""}
               `}
             >
@@ -164,10 +174,8 @@ const Footer = () => {
       </div>
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 mt-24 pt-8 border-t border-zinc-900 text-sm text-zinc-600 flex flex-col md:flex-row justify-between items-center gap-4">
-        <p>© 2026 MCA Student Portfolio.</p>
-        <p className="flex items-center gap-2">
-          Designed with <span className="text-red-500">♥</span> using React & Tailwind
-        </p>
+        <p>© 2026 Revbaar.</p>
+        <p>All rights reserved.</p>
       </div>
     </footer>
   );

@@ -5,21 +5,21 @@ import { motion } from 'framer-motion';
 const Testimonials = () => {
   const reviews = [
     {
-      text: "Working with T. Harris was a game-changer for our business. Their SEO strategies brought us to the top of search results, resulting in increased traffic and conversions.",
-      author: "Samantha W."
+      text: "Revbaar delivered an influencer-led campaign that felt authentic and drove meaningful engagement. Their digital strategy kept every touchpoint on-brand and performance-focused.",
+      author: "Ananya Rao, CEO, Vistara Threads"
     },
     {
-      text: "I highly recommend T. Harris for SEO services. Their team's expertise and dedication have significantly improved our online visibility and search engine rankings.",
-      author: "Michael K."
+      text: "Their reviews program and customer support playbook strengthened trust with our customers. The team is responsive, structured, and consistently reliable.",
+      author: "Rohit Mehta, Founder, Klaro Skin"
     },
     {
-      text: "Choosing T. Harris for SEO was the best decision we made. Their tailored approach and continuous optimization have boosted our website traffic and revenue.",
-      author: "Jessica L."
+      text: "From planning to execution, Revbaar operates like an extension of our marketing team. Clear reporting and fast iterations helped us improve conversions and retention.",
+      author: "Priya Nair, Head of Growth, SaffronCart"
     }
   ];
 
   return (
-    <section id="testimonials" className="bg-black text-white py-24 px-6 md:px-12 border-t border-zinc-800">
+    <section id="testimonials" className="bg-[#0f0f10]/85 text-white py-24 px-6 md:px-12 border-t border-zinc-800">
       <div className="max-w-7xl mx-auto">
         
         {/* Header Section */}
