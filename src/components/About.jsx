@@ -4,14 +4,14 @@ import { motion, AnimatePresence } from 'framer-motion';
 const About = () => {
   const slides = [
     {
+      name: "Reviews Management",
+      desc: "Authentic review programs that build trust, improve ratings, and lift conversions.",
+      src: "/about/reviews_marketing.jpg",
+    },
+    {
       name: "Digital Marketing",
       desc: "Performance-led campaigns that grow reach and demand across channels.",
       src: "/about/marketing.jpg",
-    },
-    {
-      name: "Reviews Marketing",
-      desc: "Authentic review strategies that build trust and lift conversions.",
-      src: "/about/reviews_marketing.jpg",
     },
     {
       name: "Search Engine Optimization",

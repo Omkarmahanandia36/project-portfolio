@@ -13,7 +13,7 @@ const Home = () => {
           transition={{ duration: 0.8 }}
           className="relative"
         >
-          <p className="text-xs uppercase tracking-[0.35em] text-zinc-500 mb-6">RERBAAR</p>
+          <p className="text-xs uppercase tracking-[0.35em] text-zinc-500 mb-6">REVBAAR</p>
           <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[0.95] tracking-tight mb-6 text-[#f3f1ec] max-w-4xl">
             review that sells <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#cbb998] to-[#e2d2b4]">influence that scale</span>
@@ -64,7 +64,7 @@ const Home = () => {
 
               <div className="grid grid-cols-2 gap-4">
                 <div className="rounded-2xl border border-zinc-800 bg-white/5 p-4">
-                  <p className="text-2xl font-display font-bold text-[#f3f1ec]">100+</p>
+                  <p className="text-2xl font-display font-bold text-[#f3f1ec]">500+</p>
                   <p className="text-xs uppercase tracking-widest text-zinc-400">Influencers</p>
                 </div>
                 <div className="rounded-2xl border border-zinc-800 bg-white/5 p-4">

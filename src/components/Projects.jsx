@@ -55,8 +55,8 @@ const Projects = () => {
           </div>
         </div>
 
-        <p className="text-sm text-zinc-400 mt-6">
-          We have more than 100+ influencers in our network.
+        <p className="text-sm text-zinc-400 mt-6 text-center">
+          We have more than 500+ influencers in our network.
         </p>
 
       </div>
