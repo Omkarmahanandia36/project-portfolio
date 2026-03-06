@@ -3,11 +3,16 @@ import Navbar from './components/Navbar';
 import Home from './components/Home'; // Or Hero.jsx if you haven't renamed it
 import About from './components/About';
 import Expertise from './components/Expertise';
+import ExpertiseDetail from './components/ExpertiseDetail';
 import Projects from './components/Projects';
 import Testimonials from './components/Testimonials'; // <--- Import this
 import Footer from './components/Footer';
 
 function App() {
+  const expertiseSlug =
+    typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('expertise') : null;
+  const isExpertiseDetailPage = Boolean(expertiseSlug);
+
   return (
     <div className="relative font-sans text-[#f3f1ec] bg-[#0b0b0c] selection:bg-[#cbb998] selection:text-[#101010] overflow-x-hidden">
       {/* Ambient background to avoid flat black space */}
@@ -19,12 +24,18 @@ function App() {
       </div>
 
       <div className="relative z-10">
-        <Navbar />
-        <Home />
-        <About />
-        <Expertise />
-        <Projects />
-        <Testimonials />
+        <Navbar isDetailPage={isExpertiseDetailPage} />
+        {isExpertiseDetailPage ? (
+          <ExpertiseDetail slug={expertiseSlug} />
+        ) : (
+          <>
+            <Home />
+            <About />
+            <Expertise />
+            <Projects />
+            <Testimonials />
+          </>
+        )}
         <Footer />
       </div>
     </div>

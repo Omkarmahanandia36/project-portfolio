@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+﻿import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const About = () => {
@@ -91,7 +91,7 @@ const About = () => {
           {/* Stats Grid */}
           <div className="grid grid-cols-2 gap-8 mt-8 border-t border-zinc-800 pt-8">
             <div>
-              <h3 className="text-4xl font-display font-bold text-white mb-2">3+</h3>
+              <h3 className="text-4xl font-display font-bold text-white mb-2">6+</h3>
               <p className="text-xs text-zinc-500 uppercase tracking-widest font-bold">Years Experience</p>
             </div>
             <div>
@@ -106,3 +106,4 @@ const About = () => {
 };
 
 export default About;
+

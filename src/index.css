@@ -22,3 +22,49 @@ html {
   animation-direction: reverse;
   will-change: transform;
 }
+
+@keyframes galleryFlowRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+@keyframes galleryFlowLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.gallery-flow-right {
+  animation: galleryFlowRight 60s linear infinite;
+  will-change: transform;
+}
+
+.gallery-flow-left {
+  animation: galleryFlowLeft 60s linear infinite;
+  will-change: transform;
+}
+
+.gallery-flow-right:hover {
+  animation-play-state: paused;
+}
+
+.gallery-flow-left:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-flow-right {
+    animation: none;
+  }
+
+  .gallery-flow-left {
+    animation: none;
+  }
+}
